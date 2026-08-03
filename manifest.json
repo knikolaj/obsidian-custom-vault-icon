@@ -1,0 +1,10 @@
+{
+  "id": "custom-vault-icon",
+  "name": "Custom Vault Icon",
+  "version": "0.3.1",
+  "minAppVersion": "1.0.0",
+  "description": "Give each vault its own Windows taskbar, tray and Alt-Tab icon so you can tell multiple open vaults apart.",
+  "author": "knikolaj",
+  "isDesktopOnly": true,
+  "authorUrl": "https://github.com/knikolaj"
+}
