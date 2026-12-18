@@ -34,7 +34,7 @@ their title, so vaults sharing one Electron process stay independent.
 ## Install (via BRAT)
 
 1. Install the **BRAT** community plugin.
-2. BRAT → *Add beta plugin* → `https://github.com/knikolaj/custom-vault-icon`
+2. BRAT → *Add beta plugin* → `https://github.com/knikolaj/obsidian-custom-vault-icon`
 3. Enable **Custom Vault Icon** in *Settings → Community plugins*.
 4. Open its settings to pick an icon.
 
